@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ArrowUp, Calendar, Phone } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { AboutSection } from './components/AboutSection';
 import { BookingSection } from './components/BookingSection';
 import { ContactSection } from './components/ContactSection';
@@ -145,6 +146,7 @@ export default function App() {
         onChangeIndex={setLightboxIndex}
       />
       <LegalModal docType={legalDoc} onClose={() => setLegalDoc(null)} />
+      <SpeedInsights />
     </div>
   );
 }
